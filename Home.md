@@ -1,7 +1,6 @@
 Welcome to the Login-NodeJS wiki!
 ## Comandos de inicio 
 npm init
-
 npm install express
 npm install mongoose
 npm install mongoose-pagination      
