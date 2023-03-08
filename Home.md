@@ -11,3 +11,4 @@ npm install bcrypt
 npm install jwt-simple              
 npm install cors                     
 npm install nodemon --save-devss
+npm instalar dotenv
